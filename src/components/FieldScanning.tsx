@@ -1,4 +1,7 @@
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "./ui/card";
+import { Badge } from "./ui/badge";
+import { Button } from "./ui/button";
 import { Progress } from "./ui/progress";
 import { Plane, Camera, Zap, MapPin } from "lucide-react";
 
